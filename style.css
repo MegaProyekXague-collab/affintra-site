@@ -1,0 +1,1 @@
+:root{font:17px system-ui;color:#182334;background:#f1f5f4}body{max-width:48rem;margin:3rem auto;padding:0 1.25rem;line-height:1.6}nav{display:flex;gap:1rem;flex-wrap:wrap}a{color:#005c52}main{margin-top:2rem;padding:clamp(1rem,4vw,3rem);background:white;border-radius:1rem}input,button{font:inherit}li{margin:.4rem 0}h1,h2{line-height:1.2}
